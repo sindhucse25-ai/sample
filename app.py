@@ -10,5 +10,8 @@ def register():
 @app.route('/validate')
 def validated():
     return "validated"
+@app.route('/repayment')
+def repayment():
+    return "repayment"
 if __name__ == '__main__':
     app.run(debug=True)
