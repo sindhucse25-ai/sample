@@ -19,5 +19,8 @@ def emiplan():
 @app.route('/default')
 def default():
     return "default"
+@app.route('/profile/borrower')
+def profile_b():
+    return "profile borrower"
 if __name__ == '__main__':
     app.run(debug=True)
