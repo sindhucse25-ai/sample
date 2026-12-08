@@ -13,5 +13,8 @@ def validated():
 @app.route('/repayment')
 def repayment():
     return "repayment"
+@app.route('/emiplan')
+def emiplan():
+    return "emiplan"
 if __name__ == '__main__':
     app.run(debug=True)
