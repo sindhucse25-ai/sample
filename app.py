@@ -6,9 +6,9 @@ def home():
 @app.route('/register', methods=['POST'])
 def register():
     # Registration logic here
-    return "User registered successfully"
+    return "User registered successfully done"
 @app.route('/validate')
-def validate():
-    return "validate"
-        if __name__ == '__main__':
-        app.run(debug=True)
+def validated():
+    return "validated"
+if __name__ == '__main__':
+    app.run(debug=True)
