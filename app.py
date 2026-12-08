@@ -16,5 +16,8 @@ def repayment():
 @app.route('/emiplan')
 def emiplan():
     return "emiplan"
+@app.route('/default')
+def default():
+    return "default"
 if __name__ == '__main__':
     app.run(debug=True)
